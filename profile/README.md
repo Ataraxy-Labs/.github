@@ -1,6 +1,6 @@
 # Welcome
 
-Ataraxy Labs builds some cool stuff that the world never saw before. 
+Ataraxy Labs builds some cool stuff that the world never saw before, but is of utmost importance now.
 
 1. [sem](https://github.com/ataraxy-labs/sem) - semantic version control CLI (diff, blame, graph, impact)
 2. [weave](https://github.com/ataraxy-labs/weave) - entity-level semantic merge driver for Git
